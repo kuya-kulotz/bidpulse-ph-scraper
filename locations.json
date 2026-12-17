@@ -1028,14 +1028,6 @@
   "region": "REGION 4-A (CALABARZON)",
   "province_id": "045800000",
   "province": "RIZAL",
-  "city_id": "045810000",
-  "city": "PILILLA"
- },
- {
-  "region_id": "040000000",
-  "region": "REGION 4-A (CALABARZON)",
-  "province_id": "045800000",
-  "province": "RIZAL",
   "city_id": "045808000",
   "city": "RODRIGUEZ"
  },
@@ -1230,22 +1222,6 @@
   "province": "NEGROS OCCIDENTAL",
   "city_id": "064501000",
   "city": "BACOLOD CITY"
- },
- {
-  "region_id": "060000000",
-  "region": "REGION 6 (WESTERN VISAYAS)",
-  "province_id": "064500000",
-  "province": "NEGROS OCCIDENTAL",
-  "city_id": "064502000",
-  "city": "BAGO CITY"
- },
- {
-  "region_id": "060000000",
-  "region": "REGION 6 (WESTERN VISAYAS)",
-  "province_id": "064500000",
-  "province": "NEGROS OCCIDENTAL",
-  "city_id": "064504000",
-  "city": "CADIZ CITY"
  },
  {
   "region_id": "070000000",
@@ -1574,14 +1550,6 @@
   "province": "SOUTH COTABATO",
   "city_id": "126312000",
   "city": "POLOMOLOK"
- },
- {
-  "region_id": "120000000",
-  "region": "REGION 12 (SOCCSKSARGEN)",
-  "province_id": "126300000",
-  "province": "SOUTH COTABATO",
-  "city_id": "126315000",
-  "city": "TANTANGAN"
  },
  {
   "region_id": "120000000",
