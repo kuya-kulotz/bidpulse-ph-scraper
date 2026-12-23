@@ -1,13 +1,13 @@
 {
- "started_at": "2026-12-22T00:21:17.311754+00:00",
- "cities_total": 154,
- "cities_ok": 154,
+ "started_at": "2026-12-23T22:46:37.036758+00:00",
+ "cities_total": 141,
+ "cities_ok": 141,
  "cities_failed": 0,
- "listings": 3529,
- "new_listings": 1223,
- "deactivated": 2333,
- "pushes_sent": 2,
+ "listings": 3475,
+ "new_listings": 342,
+ "deactivated": 396,
+ "pushes_sent": 0,
  "status": "ok",
  "error": null,
- "finished_at": "2026-12-22T00:39:47.221128+00:00"
+ "finished_at": "2026-12-23T23:02:46.700262+00:00"
 }

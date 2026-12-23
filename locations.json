@@ -28,6 +28,14 @@
   "region": "NATIONAL CAPITAL REGION (NCR)",
   "province_id": "133900000",
   "province": "NCR, CITY OF MANILA, FIRST DISTRICT",
+  "city_id": "133911000",
+  "city": "PACO"
+ },
+ {
+  "region_id": "130000000",
+  "region": "NATIONAL CAPITAL REGION (NCR)",
+  "province_id": "133900000",
+  "province": "NCR, CITY OF MANILA, FIRST DISTRICT",
   "city_id": "133912000",
   "city": "PANDACAN"
  },
@@ -84,6 +92,14 @@
   "region": "NATIONAL CAPITAL REGION (NCR)",
   "province_id": "137600000",
   "province": "NCR, FOURTH DISTRICT",
+  "city_id": "137602000",
+  "city": "CITY OF MAKATI"
+ },
+ {
+  "region_id": "130000000",
+  "region": "NATIONAL CAPITAL REGION (NCR)",
+  "province_id": "137600000",
+  "province": "NCR, FOURTH DISTRICT",
   "city_id": "137603000",
   "city": "CITY OF MUNTINLUPA"
  },
@@ -124,6 +140,14 @@
   "region": "NATIONAL CAPITAL REGION (NCR)",
   "province_id": "137400000",
   "province": "NCR, SECOND DISTRICT",
+  "city_id": "137402000",
+  "city": "CITY OF MARIKINA"
+ },
+ {
+  "region_id": "130000000",
+  "region": "NATIONAL CAPITAL REGION (NCR)",
+  "province_id": "137400000",
+  "province": "NCR, SECOND DISTRICT",
   "city_id": "137403000",
   "city": "CITY OF PASIG"
  },
@@ -158,54 +182,6 @@
   "province": "NCR, THIRD DISTRICT",
   "city_id": "137504000",
   "city": "CITY OF VALENZUELA"
- },
- {
-  "region_id": "010000000",
-  "region": "REGION 1 (ILOCOS REGION)",
-  "province_id": "015500000",
-  "province": "PANGASINAN",
-  "city_id": "015517000",
-  "city": "CALASIAO"
- },
- {
-  "region_id": "010000000",
-  "region": "REGION 1 (ILOCOS REGION)",
-  "province_id": "015500000",
-  "province": "PANGASINAN",
-  "city_id": "015546000",
-  "city": "URDANETA CITY"
- },
- {
-  "region_id": "020000000",
-  "region": "REGION 2 (CAGAYAN VALLEY)",
-  "province_id": "023100000",
-  "province": "ISABELA",
-  "city_id": "023108000",
-  "city": "CAUAYAN CITY"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "037700000",
-  "province": "AURORA",
-  "city_id": "037707000",
-  "city": "MARIA AURORA"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "030800000",
-  "province": "BATAAN",
-  "city_id": "030805000",
-  "city": "HERMOSA"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "030800000",
-  "province": "BATAAN",
-  "city_id": "030807000",
-  "city": "MARIVELES"
  },
  {
   "region_id": "030000000",
@@ -262,78 +238,6 @@
   "province": "BULACAN",
   "city_id": "031423000",
   "city": "SANTA MARIA"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "034900000",
-  "province": "NUEVA ECIJA",
-  "city_id": "034903000",
-  "city": "CABANATUAN CITY"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035401000",
-  "city": "ANGELES CITY"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035403000",
-  "city": "ARAYAT"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035416000",
-  "city": "CITY OF SAN FERNANDO (CAPITAL)"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035409000",
-  "city": "MABALACAT CITY"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035411000",
-  "city": "MAGALANG"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035413000",
-  "city": "MEXICO"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "035400000",
-  "province": "PAMPANGA",
-  "city_id": "035415000",
-  "city": "PORAC"
- },
- {
-  "region_id": "030000000",
-  "region": "REGION 3 (CENTRAL LUZON)",
-  "province_id": "036900000",
-  "province": "TARLAC",
-  "city_id": "036916000",
-  "city": "TARLAC CITY"
  },
  {
   "region_id": "040000000",
@@ -578,14 +482,6 @@
  {
   "region_id": "040000000",
   "region": "REGION 4-A (CALABARZON)",
-  "province_id": "043400000",
-  "province": "LAGUNA",
-  "city_id": "043430000",
-  "city": "VICTORIA"
- },
- {
-  "region_id": "040000000",
-  "region": "REGION 4-A (CALABARZON)",
   "province_id": "045600000",
   "province": "QUEZON",
   "city_id": "045608000",
@@ -704,14 +600,6 @@
   "city": "TAYTAY"
  },
  {
-  "region_id": "040000000",
-  "region": "REGION 4-A (CALABARZON)",
-  "province_id": "045800000",
-  "province": "RIZAL",
-  "city_id": "045814000",
-  "city": "TERESA"
- },
- {
   "region_id": "170000000",
   "region": "REGION 4-B (MIMAROPA)",
   "province_id": "175100000",
@@ -750,14 +638,6 @@
   "province": "ALBAY",
   "city_id": "050506000",
   "city": "LEGAZPI CITY"
- },
- {
-  "region_id": "050000000",
-  "region": "REGION 5 (BICOL REGION)",
-  "province_id": "050500000",
-  "province": "ALBAY",
-  "city_id": "050508000",
-  "city": "LIGAO CITY"
  },
  {
   "region_id": "050000000",
@@ -1034,6 +914,14 @@
  {
   "region_id": "090000000",
   "region": "REGION 9 (ZAMBOANGA PENINSULA)",
+  "province_id": "097200000",
+  "province": "ZAMBOANGA DEL NORTE",
+  "city_id": "097202000",
+  "city": "DIPOLOG CITY"
+ },
+ {
+  "region_id": "090000000",
+  "region": "REGION 9 (ZAMBOANGA PENINSULA)",
   "province_id": "097300000",
   "province": "ZAMBOANGA DEL SUR",
   "city_id": "097322000",
@@ -1062,6 +950,14 @@
   "province": "BUKIDNON",
   "city_id": "101312000",
   "city": "MALAYBALAY CITY"
+ },
+ {
+  "region_id": "100000000",
+  "region": "REGION 10 (NORTHERN MINDANAO)",
+  "province_id": "101300000",
+  "province": "BUKIDNON",
+  "city_id": "101321000",
+  "city": "VALENCIA CITY"
  },
  {
   "region_id": "100000000",
