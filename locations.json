@@ -68,6 +68,14 @@
   "region": "NATIONAL CAPITAL REGION (NCR)",
   "province_id": "133900000",
   "province": "NCR, CITY OF MANILA, FIRST DISTRICT",
+  "city_id": "133914000",
+  "city": "SANTA ANA"
+ },
+ {
+  "region_id": "130000000",
+  "region": "NATIONAL CAPITAL REGION (NCR)",
+  "province_id": "133900000",
+  "province": "NCR, CITY OF MANILA, FIRST DISTRICT",
   "city_id": "133915000",
   "city": "STA. MESA"
  },
@@ -196,8 +204,24 @@
   "region": "REGION 3 (CENTRAL LUZON)",
   "province_id": "031400000",
   "province": "BULACAN",
+  "city_id": "031407000",
+  "city": "CALUMPIT"
+ },
+ {
+  "region_id": "030000000",
+  "region": "REGION 3 (CENTRAL LUZON)",
+  "province_id": "031400000",
+  "province": "BULACAN",
   "city_id": "031410000",
   "city": "CITY OF MALOLOS"
+ },
+ {
+  "region_id": "030000000",
+  "region": "REGION 3 (CENTRAL LUZON)",
+  "province_id": "031400000",
+  "province": "BULACAN",
+  "city_id": "031412000",
+  "city": "CITY OF MEYCAUAYAN"
  },
  {
   "region_id": "030000000",
@@ -240,6 +264,22 @@
   "city": "SANTA MARIA"
  },
  {
+  "region_id": "030000000",
+  "region": "REGION 3 (CENTRAL LUZON)",
+  "province_id": "035400000",
+  "province": "PAMPANGA",
+  "city_id": "035411000",
+  "city": "MAGALANG"
+ },
+ {
+  "region_id": "030000000",
+  "region": "REGION 3 (CENTRAL LUZON)",
+  "province_id": "035400000",
+  "province": "PAMPANGA",
+  "city_id": "035415000",
+  "city": "PORAC"
+ },
+ {
   "region_id": "040000000",
   "region": "REGION 4-A (CALABARZON)",
   "province_id": "041000000",
@@ -254,6 +294,14 @@
   "province": "BATANGAS",
   "city_id": "041006000",
   "city": "BAUAN"
+ },
+ {
+  "region_id": "040000000",
+  "region": "REGION 4-A (CALABARZON)",
+  "province_id": "041000000",
+  "province": "BATANGAS",
+  "city_id": "041008000",
+  "city": "CALATAGAN"
  },
  {
   "region_id": "040000000",
@@ -286,6 +334,14 @@
   "province": "BATANGAS",
   "city_id": "041011000",
   "city": "LAUREL"
+ },
+ {
+  "region_id": "040000000",
+  "region": "REGION 4-A (CALABARZON)",
+  "province_id": "041000000",
+  "province": "BATANGAS",
+  "city_id": "041017000",
+  "city": "MALVAR"
  },
  {
   "region_id": "040000000",
@@ -482,6 +538,14 @@
  {
   "region_id": "040000000",
   "region": "REGION 4-A (CALABARZON)",
+  "province_id": "043400000",
+  "province": "LAGUNA",
+  "city_id": "043430000",
+  "city": "VICTORIA"
+ },
+ {
+  "region_id": "040000000",
+  "region": "REGION 4-A (CALABARZON)",
   "province_id": "045600000",
   "province": "QUEZON",
   "city_id": "045608000",
@@ -618,10 +682,26 @@
  {
   "region_id": "170000000",
   "region": "REGION 4-B (MIMAROPA)",
+  "province_id": "175200000",
+  "province": "ORIENTAL MINDORO",
+  "city_id": "175215000",
+  "city": "VICTORIA"
+ },
+ {
+  "region_id": "170000000",
+  "region": "REGION 4-B (MIMAROPA)",
   "province_id": "175300000",
   "province": "PALAWAN",
   "city_id": "175306000",
   "city": "BROOKE S POINT"
+ },
+ {
+  "region_id": "170000000",
+  "region": "REGION 4-B (MIMAROPA)",
+  "province_id": "175300000",
+  "province": "PALAWAN",
+  "city_id": "175316000",
+  "city": "PUERTO PRINCESA CITY"
  },
  {
   "region_id": "050000000",
@@ -646,6 +726,14 @@
   "province": "ALBAY",
   "city_id": "050514000",
   "city": "POLANGUI"
+ },
+ {
+  "region_id": "050000000",
+  "region": "REGION 5 (BICOL REGION)",
+  "province_id": "050500000",
+  "province": "ALBAY",
+  "city_id": "050517000",
+  "city": "TABACO CITY"
  },
  {
   "region_id": "050000000",
@@ -694,6 +782,14 @@
   "province": "CATANDUANES",
   "city_id": "052011000",
   "city": "VIRAC (CAPITAL)"
+ },
+ {
+  "region_id": "050000000",
+  "region": "REGION 5 (BICOL REGION)",
+  "province_id": "054100000",
+  "province": "MASBATE",
+  "city_id": "054111000",
+  "city": "MASBATE CITY"
  },
  {
   "region_id": "050000000",
@@ -748,8 +844,24 @@
   "region": "REGION 6 (WESTERN VISAYAS)",
   "province_id": "063000000",
   "province": "ILOILO",
+  "city_id": "063034000",
+  "city": "OTON"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "063000000",
+  "province": "ILOILO",
   "city_id": "063036000",
   "city": "PAVIA"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "063000000",
+  "province": "ILOILO",
+  "city_id": "063037000",
+  "city": "POTOTAN"
  },
  {
   "region_id": "060000000",
@@ -774,6 +886,70 @@
   "province": "NEGROS OCCIDENTAL",
   "city_id": "064501000",
   "city": "BACOLOD CITY"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064502000",
+  "city": "BAGO CITY"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064504000",
+  "city": "CADIZ CITY"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064508000",
+  "city": "ENRIQUE B. MAGALONA (SARAVIA)"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064514000",
+  "city": "ISABELA"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064518000",
+  "city": "MANAPLA"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064523000",
+  "city": "SAGAY CITY"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064526000",
+  "city": "SILAY CITY"
+ },
+ {
+  "region_id": "060000000",
+  "region": "REGION 6 (WESTERN VISAYAS)",
+  "province_id": "064500000",
+  "province": "NEGROS OCCIDENTAL",
+  "city_id": "064528000",
+  "city": "TALISAY CITY"
  },
  {
   "region_id": "070000000",
@@ -884,6 +1060,14 @@
   "region": "REGION 8 (EASTERN VISAYAS)",
   "province_id": "083700000",
   "province": "LEYTE",
+  "city_id": "083730000",
+  "city": "MACARTHUR"
+ },
+ {
+  "region_id": "080000000",
+  "region": "REGION 8 (EASTERN VISAYAS)",
+  "province_id": "083700000",
+  "province": "LEYTE",
   "city_id": "083738000",
   "city": "ORMOC CITY"
  },
@@ -966,6 +1150,14 @@
   "province": "LANAO DEL NORTE",
   "city_id": "103509000",
   "city": "LALA"
+ },
+ {
+  "region_id": "100000000",
+  "region": "REGION 10 (NORTHERN MINDANAO)",
+  "province_id": "103500000",
+  "province": "LANAO DEL NORTE",
+  "city_id": "103522000",
+  "city": "TUBOD (CAPITAL)"
  },
  {
   "region_id": "100000000",
